@@ -7,7 +7,6 @@
 * Prepared people
 * People who have their shit together
 * Unpaid Tutors
-###stuff
+### Stuff
 * Integrate with Iris
 * Google Hangouts
-;skdflsdnfonsdff
