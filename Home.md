@@ -1,1 +1,1 @@
-Welcome to the justin-tooter wiki!
+Welcome to the Paneity wiki!
