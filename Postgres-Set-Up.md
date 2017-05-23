@@ -1,6 +1,6 @@
 I'll add more instruction if needed.
 Here are the psql commands for setting up the server:
-```SQL
+```PLpgSQL
 CREATE ROLE paneity_usr WITH LOGIN PASSWORD 'password' CREATEDB;
 CREATE DATABASE paneity_dev WITH OWNER paneity_usr;
 ```
