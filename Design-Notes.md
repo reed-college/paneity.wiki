@@ -10,3 +10,5 @@
 ### Stuff
 * Integrate with Iris
 * Google Hangouts
+* Twillio -sms thing
+* gchat via gabber or xmpp protocols
