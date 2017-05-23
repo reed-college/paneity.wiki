@@ -12,3 +12,8 @@
 * Google Hangouts
 * Twillio -sms thing
 * gchat via gabber or xmpp protocols
+### Online/Offline
+* Calendar for tutors
+* Watch for mouseover events
+* Save current status Change events
+* Gonna need javascript
