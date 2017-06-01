@@ -12,6 +12,7 @@
 * Google Hangouts
 * Twillio -sms thing
 * gchat via gabber or xmpp protocols
+* Panic button that you press and a tutor calls you
 ### Online/Offline
 * Calendar for tutors
 * Watch for mouseover events
