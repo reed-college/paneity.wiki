@@ -9,3 +9,5 @@ Here is how to start running the project!
 6. `python manage.py migrate`
 7. `python manage.py runserver`
 8. Go to `localhost:8000` in your browser and there should be something there!
+
+Now you can [set up react](https://github.com/reed-college/paneity/wiki/React-Set-Up) if you want to. That part's optional.
