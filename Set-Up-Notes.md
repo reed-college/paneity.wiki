@@ -6,7 +6,8 @@ Here is how to start running the project!
 ```
 foldername
 ├── paneity
-│   ├── manage.py
+│   ├── paneity
+│   ├── manage.py
 │   └── ...
 └── Spirit
     ├── example
