@@ -20,7 +20,8 @@ foldername
     1. Open psql, or if you're in the postgres app click the '⛁' symbol that says 'postgres' below it.
     2. Type the commands on [this page](https://github.com/reed-college/paneity/wiki/Postgres-Set-Up)
 7. `python manage.py migrate`
-8. `python manage.py runserver`
-9. Go to `localhost:8000` in your browser and there should be something there!
+8. `python manage.py collectstatic`. This moves all of the `.css` and `.js` files from their different places in the repo into the `/static/` directory
+9. `python manage.py runserver`
+10. Go to `localhost:8000` in your browser and there should be something there!
 
 Now you can [set up react](https://github.com/reed-college/paneity/wiki/React-Set-Up) if you want to. That part's optional.
