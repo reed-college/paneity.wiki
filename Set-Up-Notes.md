@@ -23,5 +23,4 @@ foldername
 8. `python manage.py collectstatic`. This moves all of the `.css` and `.js` files from their different places in the repo into the `/static/` directory
 9. `python manage.py runserver`
 10. Go to `localhost:8000` in your browser and there should be something there!
-
-Now you can [set up react](https://github.com/reed-college/paneity/wiki/React-Set-Up) if you want to. That part's optional.
+11. In another terminal, activate your virtualenv and in the paniety directory type `python manage.py run_chat_server`. This will let you test out the chat functionality
