@@ -1,0 +1,3 @@
+You may have noticed that your browser only scales down to a width of 480-400px, which is far wider than most smartphone screens. To remedy this problem, so you can test your responsive design for mobile, you'll need to download the [Google Chrome Web Inspector](https://chrome.google.com/webstore/detail/web-inspector/enibedkmbpadhfofcgjcphipflcbpelf?hl=en) tool. This should take only a few minutes.
+
+When it's downloaded, open a website and left-click anywhere on the page. Select "inspect" from the dropdown menu. The inspector should overlay half of the page. On the inspector menu bar, there's an icon that looks like a smartphone and tablet. Click that. Then, on the left, you should be able to select a device or make a custom size. Good job! 
