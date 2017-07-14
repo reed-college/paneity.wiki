@@ -24,3 +24,4 @@ foldername
 9. `python manage.py runserver`
 10. Go to `localhost:8000` in your browser and there should be something there!
 11. In another terminal, activate your virtualenv and in the paniety directory type `python manage.py run_chat_server`. This will let you test out the chat functionality
+12. (optional) if you want to put some data in your db, run `python manage.py loaddata subjects courses users questions chats`
