@@ -21,7 +21,8 @@ def index(request):
         'tutor/index.html',
         {"Subjects": list(models.Subject.objects.all())})
 ```
-The view renders the web page with the correct html file (called a Template) with the Context (in this example the context is {"Subjects": list(models.Subject.objects.all())}). The context variables can be passed to the templates and called in the template using Django Template Language. DTL is very similar to Jinja2, so it may look familiar. 
+The view renders the web page with the correct html file (called a Template) with the Context (in this example the context is {"Subjects": list(models.Subject.objects.all())}). The context variables can be passed to the templates and called in the template using Django Template Language. DTL is very similar to Jinja2, so it may look familiar. For example, to call Subjects from the context, we would type `{{ Subjects }}` in the html template in the place that we'd want to display the list of all subjects.
+
 
 Once you have the template and the view set up, your page still won't load! That's because you need to add your desired address to the urls.py file. The URL page looks something like this:
 ```
@@ -58,11 +59,17 @@ This code gives Subject the following attributes: user, tutor, tutoring_classes,
 
 So, now that you inputted your favorite books, you can display the list in the template (the html file) using Django Template Language to reference the context that you created in the view, the view which is referenced in the `urlpatterns` variable for the URL that you chose. 
 
+There are lots of other details, but that is the main gist of how Django works without getting too technical (hopefully). 
+
 
 ## [Spirit](https://github.com/nitely/Spirit)
 ### Why Spirit?
 
+When we decided that we wanted a forum-like part of our app, we initially decided to create it ourselves. We looked into different django-based forum apps to see what others had done, and there were a couple main contenders. The ones we seriously looked into were: Askbot, Spirit, and DjangoBB. DjangoBB had all of the features that we wanted from the forum, but it looked very early 2000's style and we didn't like that. Askbot had nice UI, but it was still in the beta phase of development. Spirit was our best option because it was fully developed and was nice to use. The main problem that we have encountered with Spirit is the complete and utter lack of documentation. Spirit is a very large application with many, many files, and navigating these files without documentation was pretty difficult even for making small modifications. 
+
 ### How Spirit?
+
+We may never know.
 
 ## [Django Private Chat](https://github.com/Bearle/django-private-chat)
 ### Why Django Private Chat?
