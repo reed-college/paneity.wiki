@@ -21,7 +21,42 @@ def index(request):
         'tutor/index.html',
         {"Subjects": list(models.Subject.objects.all())})
 ```
-The view renders the web page with the correct html file (in this example, index.html) with the context (in this example the context is {"Subjects": list(models.Subject.objects.all())}). 
+The view renders the web page with the correct html file (called a Template) with the Context (in this example the context is {"Subjects": list(models.Subject.objects.all())}). The context variables can be passed to the templates and called in the template using Django Template Language. DTL is very similar to Jinja2, so it may look familiar. 
+
+Once you have the template and the view set up, your page still won't load! That's because you need to add your desired address to the urls.py file. The URL page looks something like this:
+```
+urlpatterns = [
+    url(r'^$', views.index, name='index'),
+    url(r'^(?P<course_id>[0-9]+)/tutors/$', views.tutors, name='tutors'),
+    url(r'^startstop/$', views.startstop, name='startstop'),
+    url(r'^inbox/$', views.inbox, name='inbox'),
+    url(r'^about/$', views.about, name='about'),
+]
+```
+When you decide what address you want for your books page, you can create a RegEx to represent the URL. Using a RegEx keeps the exact address from being static. Anyways, as you can see, each url() takes a view as input. This tells Django which exact view, and thereby which exact html file, you want Django to load for that particular URL. There's lots of fancy things we had to do with `urlpatterns` that we won't get into. 
+
+So, now our page is loading! (assuming there's no bugs). But, how will we input data? For that, we will have to talk about models. Here is an example from our models.py page:
+```
+class Student(models.Model):
+    """
+    Profile model for additional info about students
+    """
+    user = models.OneToOneField(User, on_delete=models.CASCADE)
+    tutor = models.BooleanField(default=False)
+    tutoring_classes = models.ManyToManyField(
+        'Course',
+        blank=True,
+        related_name="tutors",
+        help_text="The courses that this student can tutor in.")
+    enrolled_classes = models.ManyToManyField(
+        'Course',
+        blank=True,
+        related_name="students",
+        help_text="The courses that this student is currently enrolled in.")
+```
+This code gives Subject the following attributes: user, tutor, tutoring_classes, and enrolled_classes. Each of the attributes specify what kind of data an admin can input into the database. Here, we have examples of booleans, character fields, and many-to-many relationships with other models (Course is another model). There are many other datatypes you can choose from. To input data into the model, the easiest way is to go through the admin page. 
+
+So, now that you inputted your favorite books, you can display the list in the template (the html file) using Django Template Language to reference the context that you created in the view, the view which is referenced in the `urlpatterns` variable for the URL that you chose. 
 
 
 ## [Spirit](https://github.com/nitely/Spirit)
@@ -33,4 +68,3 @@ The view renders the web page with the correct html file (in this example, index
 ### Why Django Private Chat?
 
 ### How Django Private Chat?
-
