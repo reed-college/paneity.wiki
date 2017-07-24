@@ -72,6 +72,8 @@ There are lots of other details, but that is the main gist of how Django works w
 
 When we decided that we wanted a forum-like part of our app, we initially decided to create it ourselves. We looked into different django-based forum apps to see what others had done, and there were a couple main contenders. The ones we seriously looked into were: Askbot, Spirit, and DjangoBB. DjangoBB had all of the features that we wanted from the forum, but it looked very early 2000's style and we didn't like that. Askbot had nice UI, but it was still in the beta phase of development. Spirit was our best option because it was fully developed and was nice to use. The main problem that we have encountered with Spirit is the complete and utter lack of documentation. Spirit is a very large application with many, many files, and navigating these files without documentation was pretty difficult even for making small modifications. 
 
+Additionally, while we liked the overall structure and formatting of Spirit and its styling in terms of layout of elements on the page, we still wanted to implement certain style changes such as color schemes, buttons, drop down menu styling, the incorporation of important links to our other app in the banner/header, etc. To preserve the original formatting/layout of spirit while also being able to make the changes we wanted, we made a "reed-base.css" file in the static directory (Spirit/spirit/core/static/spirit/stylesheets/reed-base.css), which imported/referenced the original spirit styling code (by means of: @import url("/static/spirit/stylesheets/styles.all.min.css");) so that we could keep what we liked about the interface while also making the styling changes we desired.
+
 ### How Spirit?
 
 We may never know.
