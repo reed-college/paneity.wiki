@@ -1,1 +1,1 @@
-You can access the apache configuration at `/etc/apache2/sites-available/paneity.conf`
+The apache configuration is located at `/etc/apache2/sites-available/paneity.conf`
