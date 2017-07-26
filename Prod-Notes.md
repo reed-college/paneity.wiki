@@ -1,0 +1,1 @@
+You can access the apache configuration at `/etc/apache2/sites-available/paneity.conf`
