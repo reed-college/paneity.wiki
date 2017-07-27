@@ -85,4 +85,4 @@ Originally, we were going to use Google Hangouts to handle the chat aspect of th
 
 ### How Django Private Chat?
 
-Django Private Chat is a python package, so all of the files live in our virtualenv. We have some of Django Private Chat the files in our repository, like dialogs.html. The files that we have overwrite the ones in the package, so this is how we have been able to customize the chat. 
+Django Private Chat is a python package, so all of the files live in our virtualenv. We have some of the Django Private Chat files in our repository, like dialogs.html. The files that we have overwrite the ones in the package, so this is how we have been able to customize the chat. 
