@@ -81,4 +81,8 @@ We may never know.
 ## [Django Private Chat](https://github.com/Bearle/django-private-chat)
 ### Why Django Private Chat?
 
+Originally, we were going to use Google Hangouts to handle the chat aspect of the project. This was going great until we found out that Google Hangouts is allegedly being phased out. We thought that this would interfere with our ability to provide a good chat service in the future. So, we chose Django Private Chat because it is in the alpha production stage and it is the only Django chat app that supports Python 3.
+
 ### How Django Private Chat?
+
+Django Private Chat is a python package, so all of the files live in our virtualenv. We have some of Django Private Chat the files in our repository, like dialogs.html. The files that we have overwrite the ones in the package, so this is how we have been able to customize the chat. 
