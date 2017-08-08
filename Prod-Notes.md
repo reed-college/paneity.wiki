@@ -1,7 +1,7 @@
 ## Updating the server
 1. `cd` in to the project repo
 2. `git pull`
-3. `touch tmp/restart.txt`
+3. `touch ~/paneity/tmp/restart.txt`
 
 Your changes should be there!
 
